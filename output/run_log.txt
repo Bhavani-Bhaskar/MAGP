@@ -1,0 +1,172 @@
+22:14:56  START run: 14 granule(s) found, 0 already processed, 14 to run. engines=['custom', 'arosics'], res=0.01
+22:14:56    to run: MTB_AVHR_LAC_02DEC2025_0434_68527_ST0000HTD_1_1_F
+22:14:56    to run: MTB_AVHR_LAC_04FEB2026_0415_69436_ST0000HTD_1_1_F
+22:14:56    to run: MTB_AVHR_LAC_05FEB2026_0354_69450_ST0000HTD_1_1_F
+22:14:56    to run: MTB_AVHR_LAC_05MAR2026_0238_69847_ST0000HTD_1_1_F
+22:14:56    to run: MTB_AVHR_LAC_05MAR2026_0416_69848_ST0000HTD_1_1_F
+22:14:56    to run: MTB_AVHR_LAC_06JAN2026_0413_69024_ST0000HTD_1_1_F
+22:14:56    to run: MTB_AVHR_LAC_07JAN2026_0352_69038_ST0000HTD_1_1_F
+22:14:56    to run: MTB_AVHR_LAC_15DEC2025_0326_68711_ST0000HTD_1_1_F
+22:14:56    to run: MTC_AVHR_LAC_05MAR2026_0313_38005_ST0000HTD_1_1_F
+22:14:56    to run: MTC_AVHR_LAC_05MAR2026_0451_38006_ST0000HTD_1_1_F
+22:14:56    to run: MTC_AVHR_LAC_08DEC2025_0452_36770_ST0000HTD_1_1_F
+22:14:56    to run: MTC_AVHR_LAC_08NOV2025_0334_36343_ST0000HTD_1_1_F
+22:14:56    to run: MTC_AVHR_LAC_13NOV2025_0510_36415_ST0000HTD_1_1_F
+22:14:56    to run: MTC_AVHR_LAC_14DEC2025_0428_36855_ST0000HTD_1_1_F
+22:14:56  [1/14] === MTB_AVHR_LAC_02DEC2025_0434_68527_ST0000HTD_1_1_F ===
+22:14:56    input: MTB_AVHR_LAC_02DEC2025_0434_68527_ST0000HTD_1_1_F.h5  (213.3 MB)
+22:14:59    granule: 2048x4333 sensor px, 5 bands  (stage0 2s)
+22:15:15    stage1 1s + stage2 16s (x5 threads): grid 3877x4707, baseline gNCC=+0.3131
+22:15:27    masks: cloud=9.18% snow=0.08%  (12s)
+22:18:04    custom: wrote tiepoints CSV + PDF report
+22:18:04    custom: 810 tie pts, LOO RMSE=1.13px, gNCC +0.3131->+0.3433 (92s)
+22:22:39    arosics: wrote tiepoints CSV + PDF report
+22:22:39    arosics: 662 tie pts, LOO RMSE=0.64px, gNCC +0.3131->+0.3349 (241s)
+22:22:57    timings: stage0_granule=2.4s  stage1_geoloc=0.5s  stage2_ortho=15.6s  masks=11.7s  register_custom=92.2s  report_custom=59.4s  register_arosics=241.0s  report_arosics=28.2s  panel=18.2s
+22:22:57    granule done in 480s  |  batch 1/14, elapsed 480s, ~6243s remaining
+22:22:57  [2/14] === MTB_AVHR_LAC_04FEB2026_0415_69436_ST0000HTD_1_1_F ===
+22:22:57    input: MTB_AVHR_LAC_04FEB2026_0415_69436_ST0000HTD_1_1_F.h5  (228.6 MB)
+22:22:59    granule: 2048x4645 sensor px, 5 bands  (stage0 3s)
+22:23:22    stage1 1s + stage2 22s (x5 threads): grid 3967x5004, baseline gNCC=+0.4813
+22:23:35    masks: cloud=14.10% snow=2.32%  (13s)
+22:24:20    custom: wrote tiepoints CSV + PDF report
+22:24:20    custom: 403 tie pts, LOO RMSE=1.46px, gNCC +0.4813->+0.5049 (20s)
+22:30:13    arosics: wrote tiepoints CSV + PDF report
+22:30:13    arosics: 351 tie pts, LOO RMSE=0.54px, gNCC +0.4813->+0.4822 (329s)
+22:30:31    timings: stage0_granule=2.6s  stage1_geoloc=0.9s  stage2_ortho=22.1s  masks=12.6s  register_custom=19.7s  report_custom=19.1s  register_arosics=329.1s  report_arosics=18.2s  panel=18.3s
+22:30:31    granule done in 455s  |  batch 2/14, elapsed 935s, ~5609s remaining
+22:30:31  [3/14] === MTB_AVHR_LAC_05FEB2026_0354_69450_ST0000HTD_1_1_F ===
+22:30:31    input: MTB_AVHR_LAC_05FEB2026_0354_69450_ST0000HTD_1_1_F.h5  (235.2 MB)
+22:30:34    granule: 2048x4778 sensor px, 5 bands  (stage0 3s)
+22:30:55    stage1 1s + stage2 20s (x5 threads): grid 3983x5132, baseline gNCC=+0.3992
+22:31:09    masks: cloud=13.91% snow=1.37%  (14s)
+22:33:01    custom: wrote tiepoints CSV + PDF report
+22:33:01    custom: 593 tie pts, LOO RMSE=1.68px, gNCC +0.3992->+0.4179 (74s)
+22:39:44    arosics: wrote tiepoints CSV + PDF report
+22:39:44    arosics: 528 tie pts, LOO RMSE=0.87px, gNCC +0.3992->+0.4116 (371s)
+22:40:02    timings: stage0_granule=2.7s  stage1_geoloc=0.7s  stage2_ortho=20.3s  masks=13.5s  register_custom=74.3s  report_custom=31.5s  register_arosics=370.8s  report_arosics=25.3s  panel=18.6s
+22:40:02    granule done in 571s  |  batch 3/14, elapsed 1506s, ~5522s remaining
+22:40:02  [4/14] === MTB_AVHR_LAC_05MAR2026_0238_69847_ST0000HTD_1_1_F ===
+22:40:02    input: MTB_AVHR_LAC_05MAR2026_0238_69847_ST0000HTD_1_1_F.h5  (155.3 MB)
+22:40:04    granule: 2048x3155 sensor px, 5 bands  (stage0 2s)
+22:40:18    stage1 0s + stage2 13s (x5 threads): grid 3387x3580, baseline gNCC=+0.2416
+22:40:26    masks: cloud=14.30% snow=0.14%  (8s)
+22:40:51    custom: wrote tiepoints CSV + PDF report
+22:40:51    custom: 263 tie pts, LOO RMSE=2.53px, gNCC +0.2416->+0.2944 (10s)
+22:44:01    arosics: wrote tiepoints CSV + PDF report
+22:44:01    arosics: 119 tie pts, LOO RMSE=2.32px, gNCC +0.2416->+0.2956 (176s)
+22:44:11    timings: stage0_granule=1.8s  stage1_geoloc=0.5s  stage2_ortho=13.2s  masks=8.3s  register_custom=9.7s  report_custom=11.2s  register_arosics=175.7s  report_arosics=9.9s  panel=10.5s
+22:44:11    granule done in 249s  |  batch 4/14, elapsed 1755s, ~4386s remaining
+22:44:11  [5/14] === MTB_AVHR_LAC_05MAR2026_0416_69848_ST0000HTD_1_1_F ===
+22:44:11    input: MTB_AVHR_LAC_05MAR2026_0416_69848_ST0000HTD_1_1_F.h5  (227.2 MB)
+22:44:14    granule: 2048x4615 sensor px, 5 bands  (stage0 3s)
+22:44:33    stage1 1s + stage2 19s (x5 threads): grid 3956x4976, baseline gNCC=+0.3694
+22:44:46    masks: cloud=11.29% snow=0.44%  (13s)
+22:46:33    custom: wrote tiepoints CSV + PDF report
+22:46:33    custom: 713 tie pts, LOO RMSE=1.08px, gNCC +0.3694->+0.3915 (59s)
+22:51:04    arosics: wrote tiepoints CSV + PDF report
+22:51:04    arosics: 548 tie pts, LOO RMSE=3.45px, gNCC +0.3694->+0.3832 (244s)
+22:51:20    timings: stage0_granule=2.6s  stage1_geoloc=0.7s  stage2_ortho=18.8s  masks=12.7s  register_custom=59.4s  report_custom=41.1s  register_arosics=244.3s  report_arosics=21.2s  panel=16.6s
+22:51:20    granule done in 429s  |  batch 5/14, elapsed 2184s, ~3931s remaining
+22:51:20  [6/14] === MTB_AVHR_LAC_06JAN2026_0413_69024_ST0000HTD_1_1_F ===
+22:51:20    input: MTB_AVHR_LAC_06JAN2026_0413_69024_ST0000HTD_1_1_F.h5  (229.6 MB)
+22:51:22    granule: 2048x4665 sensor px, 5 bands  (stage0 2s)
+22:51:41    stage1 1s + stage2 18s (x5 threads): grid 3963x5025, baseline gNCC=+0.4988
+22:51:53    masks: cloud=17.77% snow=2.12%  (12s)
+22:53:23    custom: wrote tiepoints CSV + PDF report
+22:53:23    custom: 617 tie pts, LOO RMSE=1.43px, gNCC +0.4988->+0.5315 (57s)
+22:59:22    arosics: wrote tiepoints CSV + PDF report
+22:59:22    arosics: 418 tie pts, LOO RMSE=0.63px, gNCC +0.4988->+0.5110 (334s)
+22:59:38    timings: stage0_granule=2.3s  stage1_geoloc=0.5s  stage2_ortho=17.6s  masks=12.2s  register_custom=56.9s  report_custom=27.2s  register_arosics=334.3s  report_arosics=18.3s  panel=16.7s
+22:59:38    granule done in 498s  |  batch 6/14, elapsed 2682s, ~3576s remaining
+22:59:38  [7/14] === MTB_AVHR_LAC_07JAN2026_0352_69038_ST0000HTD_1_1_F ===
+22:59:38    input: MTB_AVHR_LAC_07JAN2026_0352_69038_ST0000HTD_1_1_F.h5  (235.1 MB)
+22:59:41    granule: 2048x4777 sensor px, 5 bands  (stage0 2s)
+23:00:00    stage1 0s + stage2 19s (x5 threads): grid 3973x5133, baseline gNCC=+0.5310
+23:00:13    masks: cloud=20.39% snow=2.25%  [HIGH CLOUD]  (13s)
+23:01:55    custom: wrote tiepoints CSV + PDF report
+23:01:55    custom: 632 tie pts, LOO RMSE=1.57px, gNCC +0.5310->+0.5744 (69s)
+23:11:43    arosics: wrote tiepoints CSV + PDF report
+23:11:43    arosics: 424 tie pts, LOO RMSE=0.92px, gNCC +0.5310->+0.5534 (565s)
+23:12:00    timings: stage0_granule=2.4s  stage1_geoloc=0.5s  stage2_ortho=18.7s  masks=12.9s  register_custom=68.9s  report_custom=27.2s  register_arosics=565.1s  report_arosics=17.1s  panel=16.5s
+23:12:00    granule done in 741s  |  batch 7/14, elapsed 3423s, ~3423s remaining
+23:12:00  [8/14] === MTB_AVHR_LAC_15DEC2025_0326_68711_ST0000HTD_1_1_F ===
+23:12:00    input: MTB_AVHR_LAC_15DEC2025_0326_68711_ST0000HTD_1_1_F.h5  (209.9 MB)
+23:12:01    granule: 2048x4264 sensor px, 5 bands  (stage0 2s)
+23:12:16    stage1 0s + stage2 14s (x5 threads): grid 3794x4643, baseline gNCC=+0.2736
+23:12:26    masks: cloud=11.77% snow=0.23%  (10s)
+23:14:11    custom: wrote tiepoints CSV + PDF report
+23:14:11    custom: 706 tie pts, LOO RMSE=1.74px, gNCC +0.2736->+0.3020 (71s)
+23:18:31    arosics: wrote tiepoints CSV + PDF report
+23:18:31    arosics: 460 tie pts, LOO RMSE=0.42px, gNCC +0.2736->+0.2996 (238s)
+23:18:44    timings: stage0_granule=1.9s  stage1_geoloc=0.4s  stage2_ortho=14.4s  masks=9.6s  register_custom=71.3s  report_custom=29.4s  register_arosics=238.5s  report_arosics=16.2s  panel=13.3s
+23:18:44    granule done in 404s  |  batch 8/14, elapsed 3828s, ~2871s remaining
+23:18:44  [9/14] === MTC_AVHR_LAC_05MAR2026_0313_38005_ST0000HTD_1_1_F ===
+23:18:44    input: MTC_AVHR_LAC_05MAR2026_0313_38005_ST0000HTD_1_1_F.h5  (161.2 MB)
+23:18:45    granule: 2048x3274 sensor px, 5 bands  (stage0 1s)
+23:18:56    stage1 0s + stage2 10s (x5 threads): grid 3423x3689, baseline gNCC=+0.3008
+23:19:02    masks: cloud=11.49% snow=0.24%  (6s)
+23:19:23    custom: wrote tiepoints CSV + PDF report
+23:19:23    custom: 315 tie pts, LOO RMSE=1.10px, gNCC +0.3008->+0.3410 (7s)
+23:21:12    arosics: wrote tiepoints CSV + PDF report
+23:21:12    arosics: 200 tie pts, LOO RMSE=4.74px, gNCC +0.3008->+0.3362 (97s)
+23:21:22    timings: stage0_granule=1.4s  stage1_geoloc=0.3s  stage2_ortho=10.1s  masks=6.5s  register_custom=7.2s  report_custom=10.1s  register_arosics=96.9s  report_arosics=8.9s  panel=9.8s
+23:21:22    granule done in 158s  |  batch 9/14, elapsed 3986s, ~2214s remaining
+23:21:22  [10/14] === MTC_AVHR_LAC_05MAR2026_0451_38006_ST0000HTD_1_1_F ===
+23:21:22    input: MTC_AVHR_LAC_05MAR2026_0451_38006_ST0000HTD_1_1_F.h5  (224.7 MB)
+23:21:24    granule: 2048x4566 sensor px, 5 bands  (stage0 2s)
+23:21:39    stage1 0s + stage2 15s (x5 threads): grid 3938x4925, baseline gNCC=+0.3633
+23:21:50    masks: cloud=9.93% snow=1.26%  (11s)
+23:22:59    custom: wrote tiepoints CSV + PDF report
+23:22:59    custom: 585 tie pts, LOO RMSE=1.34px, gNCC +0.3633->+0.4135 (41s)
+23:26:48    arosics: wrote tiepoints CSV + PDF report
+23:26:48    arosics: 610 tie pts, LOO RMSE=1.93px, gNCC +0.3633->+0.4042 (202s)
+23:27:03    timings: stage0_granule=2.1s  stage1_geoloc=0.4s  stage2_ortho=14.7s  masks=10.5s  register_custom=41.0s  report_custom=22.4s  register_arosics=202.1s  report_arosics=22.2s  panel=15.1s
+23:27:03    granule done in 341s  |  batch 10/14, elapsed 4327s, ~1731s remaining
+23:27:03  [11/14] === MTC_AVHR_LAC_08DEC2025_0452_36770_ST0000HTD_1_1_F ===
+23:27:03    input: MTC_AVHR_LAC_08DEC2025_0452_36770_ST0000HTD_1_1_F.h5  (225.1 MB)
+23:27:05    granule: 2048x4574 sensor px, 5 bands  (stage0 2s)
+23:27:22    stage1 1s + stage2 16s (x5 threads): grid 3946x4932, baseline gNCC=+0.3596
+23:27:32    masks: cloud=12.88% snow=0.47%  (11s)
+23:28:47    custom: wrote tiepoints CSV + PDF report
+23:28:47    custom: 570 tie pts, LOO RMSE=1.67px, gNCC +0.3596->+0.3851 (49s)
+23:33:01    arosics: wrote tiepoints CSV + PDF report
+23:33:01    arosics: 550 tie pts, LOO RMSE=0.96px, gNCC +0.3596->+0.3797 (230s)
+23:33:16    timings: stage0_granule=2.2s  stage1_geoloc=0.5s  stage2_ortho=15.7s  masks=10.7s  register_custom=48.7s  report_custom=20.8s  register_arosics=229.7s  report_arosics=19.0s  panel=14.6s
+23:33:16    granule done in 373s  |  batch 11/14, elapsed 4699s, ~1282s remaining
+23:33:16  [12/14] === MTC_AVHR_LAC_08NOV2025_0334_36343_ST0000HTD_1_1_F ===
+23:33:16    input: MTC_AVHR_LAC_08NOV2025_0334_36343_ST0000HTD_1_1_F.h5  (176.0 MB)
+23:33:17    granule: 2048x3576 sensor px, 5 bands  (stage0 2s)
+23:33:30    stage1 0s + stage2 12s (x5 threads): grid 3577x3978, baseline gNCC=+0.2904
+23:33:38    masks: cloud=19.31% snow=1.58%  (8s)
+23:35:06    custom: wrote tiepoints CSV + PDF report
+23:35:06    custom: 607 tie pts, LOO RMSE=1.81px, gNCC +0.2904->+0.3513 (65s)
+23:37:46    arosics: wrote tiepoints CSV + PDF report
+23:37:46    arosics: 330 tie pts, LOO RMSE=4.86px, gNCC +0.2904->+0.3386 (144s)
+23:37:57    timings: stage0_granule=1.6s  stage1_geoloc=0.3s  stage2_ortho=12.4s  masks=8.0s  register_custom=65.2s  report_custom=19.4s  register_arosics=143.8s  report_arosics=11.2s  panel=11.0s
+23:37:57    granule done in 281s  |  batch 12/14, elapsed 4980s, ~830s remaining
+23:37:57  [13/14] === MTC_AVHR_LAC_13NOV2025_0510_36415_ST0000HTD_1_1_F ===
+23:37:57    input: MTC_AVHR_LAC_13NOV2025_0510_36415_ST0000HTD_1_1_F.h5  (208.9 MB)
+23:37:59    granule: 2048x4244 sensor px, 5 bands  (stage0 2s)
+23:38:13    stage1 0s + stage2 14s (x5 threads): grid 3858x4616, baseline gNCC=+0.3721
+23:38:23    masks: cloud=3.01% snow=0.40%  (10s)
+23:44:59    custom: wrote tiepoints CSV + PDF report
+23:44:59    custom: 961 tie pts, LOO RMSE=0.71px, gNCC +0.3721->+0.4285 (333s)
+23:47:51    arosics: wrote tiepoints CSV + PDF report
+23:47:51    arosics: 934 tie pts, LOO RMSE=0.90px, gNCC +0.3721->+0.4275 (117s)
+23:48:05    timings: stage0_granule=2.2s  stage1_geoloc=0.5s  stage2_ortho=14.1s  masks=9.9s  register_custom=332.5s  report_custom=57.7s  register_arosics=116.5s  report_arosics=51.1s  panel=13.4s
+23:48:05    granule done in 608s  |  batch 13/14, elapsed 5588s, ~430s remaining
+23:48:05  [14/14] === MTC_AVHR_LAC_14DEC2025_0428_36855_ST0000HTD_1_1_F ===
+23:48:05    input: MTC_AVHR_LAC_14DEC2025_0428_36855_ST0000HTD_1_1_F.h5  (233.8 MB)
+23:48:07    granule: 2048x4751 sensor px, 5 bands  (stage0 2s)
+23:48:24    stage1 1s + stage2 17s (x5 threads): grid 3972x5102, baseline gNCC=+0.3941
+23:48:36    masks: cloud=10.64% snow=0.33%  (12s)
+23:50:32    custom: wrote tiepoints CSV + PDF report
+23:50:32    custom: 631 tie pts, LOO RMSE=1.81px, gNCC +0.3941->+0.4200 (86s)
+23:55:32    arosics: wrote tiepoints CSV + PDF report
+23:55:32    arosics: 545 tie pts, LOO RMSE=2.94px, gNCC +0.3941->+0.4159 (275s)
+23:55:47    timings: stage0_granule=2.4s  stage1_geoloc=0.5s  stage2_ortho=16.5s  masks=11.6s  register_custom=86.3s  report_custom=24.7s  register_arosics=274.5s  report_arosics=20.1s  panel=15.1s
+23:55:47    granule done in 463s  |  batch 14/14, elapsed 6051s, ~0s remaining
+23:55:48  summary.csv now 28 rows (+28 this run); rebuilt 3 charts + report.html
+23:55:48  timings.csv now 14 granules. Per-file total: min 158s, max 741s, mean 432s
+23:55:48  ALL DONE in 6051s  (14 run, 14 total)

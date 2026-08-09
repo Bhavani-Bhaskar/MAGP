@@ -1,0 +1,27 @@
+# MAGP pipeline dependencies
+# -----------------------------------------------------------------------------
+# Recommended: run inside the `geo` conda env, which already provides all of the
+# below (GDAL in particular is far easier via conda than pip):
+#
+#     conda activate geo
+#     python main.py
+#
+# GDAL (osgeo) is intentionally NOT pinned here because it must match the system
+# libgdal; install it with conda:  conda install -c conda-forge gdal
+# -----------------------------------------------------------------------------
+
+# --- core pipeline (main.py + core/utils + core/processing + core/custom) ---
+numpy
+scipy
+opencv-python          # cv2
+h5py                   # read the RAW AVHRR HDF5 granule (Stage 0)
+matplotlib             # panels, charts, report figures
+global-land-mask       # land/sea mask for the snow-aware cloud logic
+# GDAL / osgeo         # install via conda-forge (see note above)
+
+# --- arosics engine only (needed if [run].engines includes `arosics`) ---
+arosics
+geoarray
+
+# --- scripts/ utilities only ---
+pandas                 # scripts/gcp_shift_analysis.py

@@ -1,0 +1,85 @@
+# =====================================================================
+# config.txt  --  all tunable parameters for the MAGP registration pipeline
+# INI format (parsed by main.py via configparser).
+# Edit values here; nothing is hard-coded in the engine scripts.
+#
+# Relative paths in [paths] are resolved against the MAGP/ root, so the
+# defaults below work out-of-the-box: drop granules in ./input, read results
+# from ./output. Absolute paths are also accepted.
+# =====================================================================
+
+[paths]
+# Folder of INPUT granules. Two kinds are accepted (see [run].input_ext):
+#   * .h5  -- RAW AVHRR HDF5 granule (no GCPs; Stage 0 builds them). Preferred.
+#   * .tif -- a 5-band GeoTIFF granule that ALREADY carries embedded GCPs.
+input_dir  = ./input
+# Single MODIS 1 km reference used for all granules (covers the region).
+modis_tif  = /home/bhaskar/Documents/ImageReg/Data/psdd_metop/metop/modis_1km.tif
+# All outputs (per-granule folders, summary.csv, report.html) go under here.
+output_dir = ./output
+
+[run]
+# Which registration engine(s) to run: any of  custom, arosics  (comma separated).
+#   custom  -- gradient-NCC seed-and-grow (no extra deps beyond gdal/numpy/cv2/scipy)
+#   arosics -- AROSICS COREG_LOCAL (needs the `arosics` + `geoarray` packages)
+engines       = custom, arosics
+# Extensions treated as input granules (comma separated; .h5 and/or .tif).
+input_ext     = .h5
+# Registration grid resolution (deg/px); matches MODIS 1 km.
+grid_res      = 0.01
+# Write every registered band (true) or only the match band (false, faster).
+write_all_bands = true
+# Optional cap on number of granules (0 = all). Useful for a quick test run.
+max_granules  = 0
+# Skip granules already processed (a report PDF exists in their output folder),
+# so re-running only processes NEW granules and merges them into summary.csv /
+# timings.csv / report.html. Set false to force reprocessing of everything.
+skip_existing = true
+# Flag a scene in the summary + report when cloud coverage (% of valid pixels)
+# reaches this threshold -- high cloud means fewer usable tie points.
+cloud_flag_pct = 20.0
+# Stage 2 orthorectifies the bands in parallel threads (each band is an
+# independent GDAL warp). 0 = auto (min(n_bands, CPU count)); 1 = sequential.
+stage2_threads = 0
+
+[h5]
+# HDF5 dataset layout for the RAW AVHRR granule (AAPP AVHRR LAC product).
+# `image_path_template` uses {i} for the 1-based band index.
+image_path_template = /Data/image_{i}
+n_bands             = 5
+lon_path            = /Geolocation/Longitude
+lat_path            = /Geolocation/Latitude
+# Integer -> physical conversions and the fill value that marks bad geo nodes.
+lonlat_scale        = 1e-4
+lonlat_fill         = -999999
+image_scale         = 0.01
+# GCP grid: sample the full-res geolocation every N lines / pixels when
+# embedding GCPs. Smaller = denser grid (more accurate warp, slower).
+gcp_line_step       = 96
+gcp_pixel_step      = 64
+
+[bands]
+# Band used for tie-point matching (same physical quantity as MODIS: NIR).
+match_band      = 2
+# Human-readable names for output filenames: idx:name pairs.
+band_names = 1:b1, 2:b2, 3:b3a, 4:b4, 5:b5
+
+# ---------------------------------------------------------------------
+# Cloud + snow detection (core/processing.py). Snow is detected FIRST and kept
+# usable for matching; only cloud is excluded. All thresholds in physical units
+# (Ch1-3 reflectance %, Ch4/5 brightness temperature in Kelvin).
+# ---------------------------------------------------------------------
+[snow]
+ndsi_min   = 0.60     # bright Ch1 / dark 1.6um
+ndvi_max   = 0.15     # not vegetation
+band4_max  = 280.0    # cold (K)
+band1_min  = 45.0     # very bright visible
+lat_min    = 25.0     # northern part of scene only
+land_only  = true     # restrict snow to land pixels
+
+[cloud]
+band1_min      = 42.0    # bright visible
+bandsum_min    = 100.0   # bright Ch1+Ch2+Ch3
+btd_max        = 3.0     # |Ch4-Ch5| small -> opaque
+band4_max      = 290.0   # cold cloud top (K)
+closing_iters  = 2       # morphological binary_closing passes

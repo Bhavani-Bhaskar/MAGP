@@ -1,0 +1,6 @@
+3 segment geocorr/
+re-runned outputs/
+
+*.vrt
+*.h5
+*.tif
